@@ -20,26 +20,11 @@ a{color:var(--teal)}
 .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
 .wrap{max-width:1140px;margin:0 auto;padding:0 18px 64px}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+/* Site header — the site's name, at the very top of the page */
+.site-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 2px 14px}
+.site-name{display:inline-flex;align-items:center;gap:10px;font-family:"Sora","Manrope",system-ui,sans-serif;font-size:21px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.site-mark{width:11px;height:11px;background:var(--teal);border-radius:2px;flex:none}
+.site-domain{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--ink2)}
 
 /* Hero */
 .hero{position:relative;margin:0 -18px;background:#070a07}
@@ -61,24 +46,6 @@ a{color:var(--teal)}
 .grid2>*{min-width:0}
 .grid>*{min-width:0}
 label.fl{display:block}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 label.fl span{display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin-bottom:6px}
 .field-hint{display:block;font-size:12.5px;font-weight:400;color:var(--ink2);margin-top:6px;line-height:1.45}
 input[type="text"],input[type="datetime-local"],input[type="number"],select{width:100%;border:2px solid var(--teal);border-radius:8px;background:#ffffff;color:#0c1206;color-scheme:light;font:inherit;font-size:15px;font-weight:600;padding:10px 12px}
@@ -104,28 +71,6 @@ input:focus,select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 
 .empty-state p{margin:0;color:var(--ink2);font-size:14.5px;max-width:520px;margin-left:auto;margin-right:auto}
 .results-wrap{margin-top:4px}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* Combined Top Picks section — the best option from EVERY sector together, at the very top of the results.
    Rendered as a dark console panel in both color schemes. */
 .toppicks{margin-top:20px;background:var(--panel);color:var(--panel-ink);border:1px solid var(--panel-line);border-radius:12px;padding:20px;box-shadow:var(--shadow)}
@@ -144,24 +89,6 @@ input:focus,select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 
 .tp-overall{margin:16px 0 0;font-size:13.5px;color:var(--panel-ink2)}
 .tp-overall strong{color:var(--panel-ink)}
 .all-label{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin:16px 0 2px}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* Complete cost of the trip — ticket + getting to/from the terminal + parking + tolls */
 .complete{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;box-shadow:var(--shadow)}
@@ -183,26 +110,6 @@ input:focus,select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 
 .cc-total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:10px;margin-top:2px}
 .cc-total .cc-total-lbl{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 .cc-total .cc-total-amt{font-family:"IBM Plex Mono",monospace;font-size:24px;font-weight:700;color:var(--price);line-height:1}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .cc-alt{font-size:12.5px;color:var(--ink2);line-height:1.5;margin-top:10px;border-top:1px solid var(--line);padding-top:9px}
 .cc-alt strong{color:var(--ink)}
 .cc-time{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:9px;margin-top:9px;border-top:2px solid var(--ink)}
@@ -221,22 +128,6 @@ input:focus,select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 
 .chip:hover{border-color:var(--teal)}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .controls select{width:auto}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* Mode sections */
 #sections{counter-reset:mode}
@@ -258,26 +149,6 @@ input:focus,select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 
 .row-times{font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:var(--ink2)}
 .row-times b{color:var(--ink)}
 .meta-line{font-size:13px;color:var(--ink2)}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .row-side{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:4px}
 .price{font-family:"IBM Plex Mono",monospace;font-size:25px;font-weight:700;color:var(--price);line-height:1}
 .price small{font-size:12px;color:var(--ink2);font-weight:500}
@@ -293,21 +164,6 @@ input:focus,select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 
 .depart-line b{font-weight:800}
 .depart-note{font-size:13.5px;font-weight:700;color:var(--ink);background:var(--teal-soft);border-radius:6px;padding:8px 11px;margin:10px 0 2px}
 .tp-card .tp-from{font-size:12.5px;color:var(--panel-ink);font-weight:700;margin-top:2px}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* Drive breakdown */
 .breakdown{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-top:12px}
@@ -334,26 +190,3 @@ footer p{margin:0 0 8px}
   .row-complete{text-align:left}
 }
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.row,.swap,.preset,.chip,.compare-btn{transition:none}}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
