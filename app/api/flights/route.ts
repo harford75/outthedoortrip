@@ -18,6 +18,42 @@ const COMPANIES: Record<string, string> = {
   united: "United Airlines",
   american: "American Airlines",
   delta: "Delta Air Lines",
+  // International airlines (Dec 24, 2026): foreign-country trips price
+  // these carriers live, matched by name exactly like the domestic set.
+  icelandair: "Icelandair",
+  aerlingus: "Aer Lingus",
+  play: "PLAY",
+  norse: "Norse Atlantic Airways",
+  tap: "TAP Air Portugal",
+  british: "British Airways",
+  virgin: "Virgin Atlantic",
+  lufthansa: "Lufthansa",
+  airfrance: "Air France",
+  klm: "KLM",
+  iberia: "Iberia",
+  ita: "ITA Airways",
+  turkish: "Turkish Airlines",
+  aircanada: "Air Canada",
+  westjet: "WestJet",
+  aeromexico: "Aeromexico",
+  volaris: "Volaris",
+  emirates: "Emirates",
+  qatar: "Qatar Airways",
+  swiss: "Swiss",
+  austrian: "Austrian Airlines",
+  sas: "SAS",
+  finnair: "Finnair",
+  lot: "LOT Polish Airlines",
+  ana: "ANA",
+  jal: "Japan Airlines",
+  korean: "Korean Air",
+  cathay: "Cathay Pacific",
+  singapore: "Singapore Airlines",
+  qantas: "Qantas",
+  etihad: "Etihad Airways",
+  copa: "Copa Airlines",
+  avianca: "Avianca",
+  latam: "LATAM Airlines",
 };
 
 function norm(name: string): string {
@@ -30,6 +66,11 @@ function norm(name: string): string {
 const BY_NORM: Record<string, string> = {};
 for (const key of Object.keys(COMPANIES)) BY_NORM[norm(COMPANIES[key])] = COMPANIES[key];
 BY_NORM[norm("Delta")] = "Delta Air Lines";
+BY_NORM[norm("TAP Portugal")] = "TAP Air Portugal";
+BY_NORM[norm("Norse Atlantic")] = "Norse Atlantic Airways";
+BY_NORM[norm("All Nippon Airways")] = "ANA";
+BY_NORM[norm("Scandinavian Airlines")] = "SAS";
+BY_NORM[norm("LOT")] = "LOT Polish Airlines";
 
 type Hit = { total: number; stops: number; duration: number };
 const mem = new Map<string, { at: number; body: unknown }>();
